@@ -133,19 +133,6 @@ Make sure MongoDB is running or that your MongoDB connection string is valid.
 ![Light Theme](screenshots/wardrobe_light_theme.png)
 
 
-## AI Tool Usage
-
-AI tools were used as development assistants during the project.
-
-The following activities can be documented based on the work actually performed:
-
-- Used AI assistance to understand the project requirements and plan the application structure.
-- Used AI assistance to debug errors and improve code readability.
-- Used AI assistance to refine UI layouts and improve the user experience.
-- Used AI assistance to understand API integration and authentication-related concepts.
-
-**Code0 VS Code Extension:** Add 3–5 specific activities you personally completed using Code0, such as codebase exploration, understanding component relationships, debugging, or reviewing generated suggestions. Only include activities you actually performed.
-
 ## Future Enhancements
 
 - Favourite clothing items.
@@ -159,14 +146,3 @@ The following activities can be documented based on the work actually performed:
 - The application currently focuses on wardrobe organisation and basic wear tracking.
 
 
-## Code0 / CodeZero AI development experience
-CodeZero is a VS Code engineering workspace. It helps developers understand repositories, inspect dependencies and Git history, map a feature, plan changes and work with a compatible coding agent. It does not replace the developer's understanding or independently guarantee correctness.
-
-During this project, document the real work you do with CodeZero. Suggested activities:
-1. Ask it to explain the route → controller → model flow for the wardrobe feature; independently trace the code.
-2. Ask it to review the Mongoose schema and ownership rules; verify that every query uses the authenticated user's ID.
-3. Ask it to help plan image upload; independently test file type/size handling and the returned URL.
-4. Ask it to review JWT middleware; test missing, malformed and expired tokens.
-5. Ask it to identify edge cases for wear tracking; reproduce and verify fixes.
-
-For each activity, record the prompt, what CodeZero suggested, what you checked yourself, and the actual outcome. Do not claim an activity was performed until you have done it.
