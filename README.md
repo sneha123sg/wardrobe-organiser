@@ -133,6 +133,26 @@ Make sure MongoDB is running or that your MongoDB connection string is valid.
 ![Light Theme](screenshots/wardrobe_light_theme.png)
 
 
+## AI Development Experience – CodeZero
+
+I used the CodeZero VS Code extension as an AI development assistant while building ReWear. It helped me understand the existing codebase, analyse application workflows, identify potential issues and improve code quality.
+
+### Tasks Performed Using CodeZero
+
+1. **Project Architecture Analysis:** Used CodeZero to understand the overall MERN stack architecture and trace how data flows between React components, Express routes, controllers and MongoDB.
+
+2. **CRUD Workflow Analysis:** Analysed the implementation of wardrobe management operations, including adding, displaying, updating and deleting clothing items.
+
+3. **Authentication Analysis:** Used CodeZero to understand the authentication workflow, including user registration, bcrypt password hashing, JWT generation and protected routes.
+
+4. **Bug Identification:** Used CodeZero to review the codebase and identify potential issues related to API handling, input validation, error handling and database operations.
+
+5. **Code Quality Review:** Used CodeZero to review the project structure and identify opportunities to improve code organisation, reusability and maintainability.
+
+### How AI Assisted My Development
+
+CodeZero was used primarily to understand and review the codebase, explore application workflows and receive suggestions for improvements. I reviewed its explanations and suggestions to understand the implementation and make development decisions.
+
 ## Future Enhancements
 
 - Favourite clothing items.
